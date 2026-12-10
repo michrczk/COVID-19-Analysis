@@ -1,8 +1,8 @@
-\# Analysis
+# Analysis
 
 
 
-\## How have COVID-19 deaths changed over time?
+## How have COVID-19 deaths changed over time?
 
 
 
@@ -14,47 +14,47 @@ The second period with a relatively high number of deaths was the summer season,
 
 
 
-!\[Line chart](screenshots/01.png)
+![Line chart](screenshots/01.png)
 
-!\[Column chart](screenshots/02.png)
-
-
-
-
-
-\## How does age impact COVID-19 deaths?
-
-
-
-The visualisations shows an increasing trend in the number of COVID-19 deaths across older age groups. The highest number of deaths was recorded among people aged \*\*85 and older\*\*, with approximately \*\*298,000 deaths\*\*. In contrast, the lowest number was observed in the \*\*15–24 age group\*\*, with approximately \*\*500 deaths\*\*.
-
-
-
-!\[visualization](screenshots/03.png)
-
-!\[visualization](screenshots/04.png)
+![Column chart](screenshots/02.png)
 
 
 
 
 
-
-
-\## Did gender affect COVID-19 mortality?
-
-
-
-The number of COVID-19-related deaths was higher among men than women. However, in the \*\*85 and older\*\* age group, the trend differed: the number of deaths among men began to decline, while the number among women continued to increase.
+## How does age impact COVID-19 deaths?
 
 
 
-!\[visualization](screenshots/05.png)
+The visualisations shows an increasing trend in the number of COVID-19 deaths across older age groups. The highest number of deaths was recorded among people aged **85 and older**, with approximately **298,000 deaths**. In contrast, the lowest number was observed in the **15–24 age group**, with approximately **500 deaths**.
+
+
+
+![visualization](screenshots/03.png)
+
+![visualization](screenshots/04.png)
 
 
 
 
 
-\## Relationship between COVID-19 and pneumonia
+
+
+## Did gender affect COVID-19 mortality?
+
+
+
+The number of COVID-19-related deaths was higher among men than women. However, in the **85 and older** age group, the trend differed: the number of deaths among men began to decline, while the number among women continued to increase.
+
+
+
+![visualization](screenshots/05.png)
+
+
+
+
+
+## Relationship between COVID-19 and pneumonia
 
 
 
@@ -66,15 +66,15 @@ The first part of Figure 14 (scatter plot) illustrates a relationship between th
 
 
 
-!\[visualization](screenshots/06.png)
+![visualization](screenshots/06.png)
 
-!\[visualization](screenshots/07.png)
-
-
+![visualization](screenshots/07.png)
 
 
 
-\## Was there a seasonal pattern in COVID-19 deaths?
+
+
+## Was there a seasonal pattern in COVID-19 deaths?
 
 
 
@@ -82,13 +82,13 @@ The visualization illustrates the seasonality of COVID-19 deaths, with the highe
 
 
 
-!\[visualization](screenshots/08.png)
+![visualization](screenshots/08.png)
 
 
 
 
 
-\## Impact of COVID-19 on total mortality
+## Impact of COVID-19 on total mortality
 
 
 
@@ -100,15 +100,15 @@ The analysis was broken down by year, with the highest percentage recorded in 20
 
 
 
-!\[visualization](screenshots/09.png)
+![visualization](screenshots/09.png)
 
-!\[visualization](screenshots/10.png)
-
-
+![visualization](screenshots/10.png)
 
 
 
-\## Did influenza and COVID-19 have similar time pattern?
+
+
+## Did influenza and COVID-19 have similar time pattern?
 
 
 
@@ -116,33 +116,33 @@ The visualization highlights a significant disparity between COVID-19-related de
 
 
 
-!\[visualization](screenshots/11.png)
+![visualization](screenshots/11.png)
 
 
 
 
 
-\## Which US states had the most COVID-19 mortality rates?
+## Which US states had the most COVID-19 mortality rates?
 
 
 
-The two dashboards below illustrate the geographical distribution of COVID-19 deaths across US states. Both dashboards use a filter showing the \*\*15 states with the highest number of recorded deaths\*\*. The analysis examines deaths involving comorbidities (Figure 18) and the distribution of deaths by sex (Figure 19).
+The two dashboards below illustrate the geographical distribution of COVID-19 deaths across US states. Both dashboards use a filter showing the **15 states with the highest number of recorded deaths**. The analysis examines deaths involving comorbidities (Figure 18) and the distribution of deaths by sex (Figure 19).
 
 
 
-California and Texas each recorded more than \*\*100,000 COVID-19-related deaths involving comorbidities\*\*.
+California and Texas each recorded more than **100,000 COVID-19-related deaths involving comorbidities**.
 
 
 
-!\[visualization](screenshots/12.png)
+![visualization](screenshots/12.png)
 
-!\[visualization](screenshots/13.png)
-
-
+![visualization](screenshots/13.png)
 
 
 
-\## Conclusion 
+
+
+## Conclusion 
 
 
 
