@@ -1,8 +1,8 @@
-\# COVID-19 Deaths Analysis – United States
+# COVID-19 Deaths Analysis – United States
 
 
 
-\## Introduction
+## Introduction
 
 
 
@@ -24,51 +24,50 @@ Data processing, analysis and dashboard development were performed using \*\*Mic
 
 
 
-\## Research Questions
+## Research Questions
 
 
+- How did the number of COVID-19 deaths change over time?
 
-\- How did the number of COVID-19 deaths change over time?
+- How did age affect the number of COVID-19 deaths?
 
-\- How did age affect the number of COVID-19 deaths?
+- Did sex affect COVID-19 mortality?
 
-\- Did sex affect COVID-19 mortality?
+- What was the relationship between COVID-19 and pneumonia?
 
-\- What was the relationship between COVID-19 and pneumonia?
+- Was there a seasonal pattern in COVID-19 deaths?
 
-\- Was there a seasonal pattern in COVID-19 deaths?
+- How did COVID-19 affect total mortality?
 
-\- How did COVID-19 affect total mortality?
+- Did influenza and COVID-19 follow similar patterns over time?
 
-\- Did influenza and COVID-19 follow similar patterns over time?
+- Which demographic groups were most at risk?
 
-\- Which demographic groups were most at risk?
-
-\- Which US states had the highest number of COVID-19 deaths?
-
-
-
-
-
-\## Analysis Objectives
-
-
-
-\- Analyze COVID-19 mortality in relation to demographic factors, comorbidities, time periods and geographical distribution across US states.
-
-\- Identify increasing and decreasing trends, as well as seasonal patterns in COVID-19-related deaths.
-
-\- Identify demographic groups and geographical regions most affected by COVID-19 mortality.
+- Which US states had the highest number of COVID-19 deaths?
 
 
 
 
 
-\## Data Source
+## Analysis Objectives
 
 
 
-The data was obtained from \[data.cdc.gov](https://data.cdc.gov/). The dataset was created by the \*National Center for Health Statistics (NCHS)\* and is published under the \*Public Domain U.S. Government\* license, which permits its use in this project.
+- Analyze COVID-19 mortality in relation to demographic factors, comorbidities, time periods and geographical distribution across US states.
+
+- Identify increasing and decreasing trends, as well as seasonal patterns in COVID-19-related deaths.
+
+- Identify demographic groups and geographical regions most affected by COVID-19 mortality.
+
+
+
+
+
+## Data Source
+
+
+
+The data was obtained from [data.cdc.gov](https://data.cdc.gov/). The dataset was created by the *National Center for Health Statistics (NCHS)* and is published under the *Public Domain U.S. Government* license, which permits its use in this project.
 
 
 
@@ -80,9 +79,9 @@ The dataset structure is presented in the screenshot below.
 
 
 
-https://data.cdc.gov/National-Center-for-Health-Statistics/Provisional-COVID-19-Deaths-by-Sex-and-Age/9bhg-hcku/about\_data
+https://data.cdc.gov/National-Center-for-Health-Statistics/Provisional-COVID-19-Deaths-by-Sex-and-Age/9bhg-hcku/about_data
 
 
 
-!\[Dataset Structure](structure/screenshots/01.png)
+![Dataset Structure](structure/screenshots/01.png)
 
